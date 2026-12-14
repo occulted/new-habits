@@ -31,6 +31,11 @@ Não renomeie chaves nem ids: os dados do Ikaro já estão salvos nesse formato.
 
 Bem-estar em verde-limão: fundo `#e9efd6`, cards brancos arredondados (raio 22–28px), acento `#d4f25a`, botões pretos em pílula, fonte Plus Jakarta Sans, ícones SVG em traço dentro de círculos pastel (sem emoji). Tema escuro via `light-dark()`. Alvo principal: iPhone, 360–430px de largura, áreas de toque de 44px+.
 
+## Bichinho 3D
+
+- GLBs em `assets/pet/3d/fase{1..5}.glb`, carregados por caminho relativo fora do claude.ai. No artifact, `.glb` não é servido como arquivo: os modelos são assets (`upload_asset`, capability `assets`) e o app usa `/_blob/<id>` da lista `GLB_BLOB` em `index.html`. Trocou um GLB? Suba de novo e atualize o id. Sem Draco: o decoder vem de um host bloqueado pela CSP. Texturas em WebP 1024 via `gltf-transform optimize --compress false --texture-compress webp --texture-size 1024 --simplify false`.
+- `<model-viewer>` 4.3.1 (UMD, jsDelivr) só é carregado ao abrir a Evolução.
+
 ## Antes de gastar créditos
 
 Qualquer geração no Higgsfield/Meshy (imagem, vídeo, 3D): informar o custo estimado e esperar a confirmação do Ikaro.
