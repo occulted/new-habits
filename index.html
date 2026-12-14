@@ -214,7 +214,11 @@ input,select{font:inherit;font-size:16px;width:100%;color:var(--ink);background:
 .pa svg,.pa img{width:100%;height:100%;display:block;overflow:visible;object-fit:contain}
 .bob{animation:bob 3.2s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-6px)}}
-.pet.tired .pa svg{filter:saturate(.35) brightness(.95)}
+.pet.tired .pa svg,.pet.tired .pa model-viewer{filter:saturate(.35) brightness(.95)}
+.pa{position:relative}
+.pa svg{transition:opacity .3s}
+.pa model-viewer{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .4s;pointer-events:none;--poster-color:transparent;background:transparent}
+.pa.on model-viewer{opacity:1}.pa.on svg{opacity:0}
 .pn{display:block;font-size:clamp(22px,6vw,28px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .pi small{font-weight:700;font-size:13px;opacity:.7}
 .bub{background:#fff;border-radius:18px 18px 18px 4px;padding:9px 12px;font-weight:600;font-size:14px;line-height:1.35;margin:10px 0 0}
@@ -474,6 +478,28 @@ function render(){
   if(last.length)h+=sh('Resgatados','')+`<ul>${last.map(s=>`<li class="it done"><span class="ic" style="background:#ebe3ff;color:#6a48cf">${sv('gift')}</span><span class="tx"><b style="text-decoration:none">${esc(s.title)}</b><small>${esc(fmt(s.date))}</small></span><span class="pp">−${esc(s.cost)}</span></li>`).join('')}</ul>`;
  }
  v.innerHTML=h;
+ if(S.tab==='daily')mountHero(sgNow);
+}
+// O card principal é redesenhado a cada toque: o mesmo <model-viewer> é reaproveitado para não recarregar o modelo.
+function mountHero(sg){
+ const pa=document.querySelector('#view .pa[data-pet]');if(!pa)return;
+ loadMV().then(()=>{
+  if(!pa.isConnected)return;
+  let mv=S.heroMV;
+  if(!mv){
+   mv=S.heroMV=document.createElement('model-viewer');
+   mv.setAttribute('interaction-prompt','none');mv.setAttribute('disable-zoom','');mv.setAttribute('disable-pan','');
+   mv.setAttribute('shadow-intensity','1');mv.setAttribute('exposure','1.05');
+   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){mv.setAttribute('auto-rotate','');mv.setAttribute('auto-rotate-delay','0');mv.setAttribute('rotation-per-second','18deg')}
+   mv.addEventListener('load',()=>{mv.dataset.ok='1';mv.closest('.pa')?.classList.add('on')});
+   mv.addEventListener('error',()=>{mv.dataset.ok='';mv.closest('.pa')?.classList.remove('on')});
+  }
+  mv.setAttribute('alt',`${petName()}, ${STAGES[sg].n}, em 3D`);
+  const src=glbUrl(sg);
+  if(mv.getAttribute('src')!==src){mv.dataset.ok='';mv.setAttribute('src',src)}
+  pa.append(mv);
+  if(mv.dataset.ok==='1')pa.classList.add('on');
+ }).catch(()=>{});
 }
 
 const busy=new Set();
