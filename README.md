@@ -1,4 +1,4 @@
-# Meu jogo
+# New Habits
 
 Jogo de vida gamificado, inspirado no protocolo de reset do Dan Koe: hábitos diários fixos, desafios semanais, metas do mês e do ano, conquistas, loja de recompensas e um bichinho virtual (o **Ciclo**, versão chibi da Cyclical Entity do @occulted) que evolui conforme você sobe de nível.
 

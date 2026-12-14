@@ -1,4 +1,4 @@
-# CLAUDE.md — Meu jogo
+# CLAUDE.md — New Habits
 
 App pessoal do Ikaro (artista, @occulted). Português do Brasil em toda a interface e nos textos.
 
