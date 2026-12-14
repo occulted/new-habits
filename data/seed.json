@@ -1,0 +1,273 @@
+{
+ "items": {
+  "a1coletiva": {
+   "cat": "arte",
+   "created": 40,
+   "horizon": "ano",
+   "icon": "brush",
+   "kind": "goal",
+   "pts": 500,
+   "title": "Participar de uma exposição coletiva"
+  },
+  "a2residencia": {
+   "cat": "arte",
+   "created": 41,
+   "horizon": "ano",
+   "icon": "star",
+   "kind": "goal",
+   "pts": 800,
+   "title": "Conseguir uma residência paga fora do Brasil"
+  },
+  "a3solo": {
+   "cat": "arte",
+   "created": 42,
+   "horizon": "ano",
+   "icon": "trophy",
+   "kind": "goal",
+   "pts": 800,
+   "title": "Bônus: fazer uma exposição solo"
+  },
+  "a4renda": {
+   "cat": "dinheiro",
+   "created": 43,
+   "horizon": "ano",
+   "icon": "coin",
+   "kind": "goal",
+   "pts": 500,
+   "title": "Renda mínima estável o ano inteiro"
+  },
+  "d1arte": {
+   "cat": "arte",
+   "created": 1,
+   "icon": "brush",
+   "kind": "daily",
+   "pts": 20,
+   "title": "Bloco de arte (60–90 min)"
+  },
+  "d2grana": {
+   "cat": "dinheiro",
+   "created": 2,
+   "icon": "coin",
+   "kind": "daily",
+   "pts": 20,
+   "title": "Bloco de dinheiro (60–90 min)"
+  },
+  "d3ideia": {
+   "cat": "arte",
+   "created": 3,
+   "icon": "book",
+   "kind": "daily",
+   "pts": 5,
+   "title": "Anotar ideias no caderno"
+  },
+  "d4cel": {
+   "cat": "corpo",
+   "created": 4,
+   "icon": "phone",
+   "kind": "daily",
+   "pts": 5,
+   "title": "Celular fora do alcance durante os blocos"
+  },
+  "d5extra": {
+   "cat": "extra",
+   "created": 5,
+   "icon": "mail",
+   "kind": "daily",
+   "pts": 5,
+   "title": "Extra: posts, e-mails ou organização"
+  },
+  "d6treino": {
+   "cat": "corpo",
+   "created": 2.5,
+   "icon": "dumbbell",
+   "kind": "daily",
+   "pts": 15,
+   "title": "Treinar"
+  },
+  "d7medita": {
+   "cat": "corpo",
+   "created": 2.6,
+   "icon": "lotus",
+   "kind": "daily",
+   "pts": 10,
+   "title": "Meditar 15 min"
+  },
+  "d8comida": {
+   "cat": "corpo",
+   "created": 2.7,
+   "icon": "leaf",
+   "kind": "daily",
+   "pts": 10,
+   "title": "Alimentação: comer bem hoje"
+  },
+  "g01renda": {
+   "cat": "dinheiro",
+   "created": 20,
+   "horizon": "mes",
+   "icon": "coin",
+   "kind": "goal",
+   "pts": 40,
+   "title": "Definir minha renda mínima mensal e o caminho principal"
+  },
+  "g02site": {
+   "cat": "dinheiro",
+   "created": 21,
+   "horizon": "mes",
+   "icon": "bolt",
+   "kind": "goal",
+   "pts": 100,
+   "title": "Publicar o site novo"
+  },
+  "g03acheronte": {
+   "cat": "arte",
+   "created": 22,
+   "horizon": "mes",
+   "icon": "brush",
+   "kind": "goal",
+   "pts": 100,
+   "title": "Finalizar a vídeo-arte do Acheronte"
+  },
+  "g04chora": {
+   "cat": "arte",
+   "created": 23,
+   "horizon": "mes",
+   "icon": "heart",
+   "kind": "goal",
+   "pts": 20,
+   "title": "Postar \"chora agora rir depois\""
+  },
+  "g05pofisch": {
+   "cat": "arte",
+   "created": 24,
+   "horizon": "mes",
+   "icon": "book",
+   "kind": "goal",
+   "pts": 20,
+   "title": "Postar a matéria da POFISCH"
+  },
+  "g06colares": {
+   "cat": "dinheiro",
+   "created": 25,
+   "horizon": "mes",
+   "icon": "gift",
+   "kind": "goal",
+   "pts": 50,
+   "title": "Produzir um lote de colares e pôr à venda"
+  },
+  "g07atelier": {
+   "cat": "arte",
+   "created": 26,
+   "horizon": "mes",
+   "icon": "brush",
+   "kind": "goal",
+   "pts": 150,
+   "title": "Aplicar: Do Atelier Direto a Você (até 30/01)"
+  },
+  "g08rijks": {
+   "cat": "arte",
+   "created": 27,
+   "horizon": "mes",
+   "icon": "star",
+   "kind": "goal",
+   "pts": 150,
+   "title": "Aplicar: Rijksakademie (01/01 a 01/02)"
+  },
+  "g09psiq": {
+   "cat": "corpo",
+   "created": 28,
+   "horizon": "mes",
+   "icon": "heart",
+   "kind": "goal",
+   "pts": 60,
+   "title": "Marcar psiquiatra / TCC para o TDAH"
+  },
+  "r1role": {
+   "cat": "extra",
+   "created": 60,
+   "icon": "heart",
+   "kind": "reward",
+   "pts": 150,
+   "title": "Rolê ou saída sem culpa"
+  },
+  "r2livre": {
+   "cat": "extra",
+   "created": 61,
+   "icon": "moon",
+   "kind": "reward",
+   "pts": 250,
+   "title": "Dia inteiro livre"
+  },
+  "r3compra": {
+   "cat": "extra",
+   "created": 62,
+   "icon": "gift",
+   "kind": "reward",
+   "pts": 400,
+   "title": "Comprar algo para mim (já com dinheiro em caixa)"
+  },
+  "r4serie": {
+   "cat": "extra",
+   "created": 63,
+   "icon": "star",
+   "kind": "reward",
+   "pts": 60,
+   "title": "Noite de série/jogo sem culpa"
+  },
+  "w1check": {
+   "cat": "corpo",
+   "created": 10,
+   "icon": "target",
+   "kind": "weekly",
+   "pts": 40,
+   "title": "Check-in de domingo no doc"
+  },
+  "w2edital": {
+   "cat": "arte",
+   "created": 11,
+   "icon": "star",
+   "kind": "weekly",
+   "pts": 40,
+   "title": "Avançar ou enviar 1 edital/residência"
+  },
+  "w3body": {
+   "cat": "corpo",
+   "created": 12,
+   "icon": "users",
+   "kind": "weekly",
+   "pts": 20,
+   "title": "Body doubling com um amigo artista"
+  },
+  "w4reserva": {
+   "cat": "dinheiro",
+   "created": 13,
+   "icon": "coin",
+   "kind": "weekly",
+   "pts": 20,
+   "title": "Separar a parte da reserva do que entrou"
+  },
+  "w5editais": {
+   "cat": "arte",
+   "created": 14,
+   "icon": "search",
+   "kind": "weekly",
+   "pts": 10,
+   "title": "Olhar novos editais (Mapa das Artes, Res Artis)"
+  },
+  "w6descanso": {
+   "cat": "corpo",
+   "created": 15,
+   "icon": "moon",
+   "kind": "weekly",
+   "pts": 10,
+   "title": "Dia de descanso planejado"
+  }
+ },
+ "meta": {
+  "settings": {
+   "anti": "Ser infeliz no Brasil daqui a 5–10 anos, trabalhando com publicidade num escritório ou numa agência só para sobreviver. Com alguém que eu não amo nem admiro por completo. Evitando lembrar das minhas metas antigas porque dói. Acordando para resolver os problemas dos outros enquanto escondo os meus.",
+   "petName": "Cycle",
+   "vision": "Feliz produzindo minha arte: quadros, esculturas, instalações. Viajando o mundo em residências e me entendendo cada vez mais. Ateliê fixo no Brasil, pelo menos 1 ano morando fora e uma galeria boa aqui que entende meu trabalho e me ajuda a prosperar.",
+   "why2": "Para fazer tracking das minhas coisas todos os dias e enxergar melhor as minhas metas: arte, dinheiro, corpo e mente."
+  }
+ }
+}
